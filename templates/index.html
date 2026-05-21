@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Global Macro Terminal</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0a0f1c;
+      color: white;
+      display: flex;
+    }
+
+    #sidebar {
+      width: 240px;
+      background: #0f172a;
+      padding: 20px;
+      border-right: 1px solid #1f2937;
+    }
+
+    #map {
+      flex: 1;
+      height: 100vh;
+    }
+
+    #panel {
+      width: 320px;
+      background: #0f172a;
+      padding: 20px;
+      border-left: 1px solid #1f2937;
+      overflow-y: auto;
+    }
+
+    .card {
+      background: #111827;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+
+    .label {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+
+    .value {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .title {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    #gdpChart {
+      height: 220px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="sidebar">
+  <h3>denggy Trading</h3>
+
+  <div class="card">
+    <div class="label">Bitcoin</div>
+    <div class="value" id="btcPrice">-</div>
+  </div>
+
+</div>
+
+<div id="map"></div>
+
+<div id="panel">
+  <div class="title" id="countryName">Select Country</div>
+
+  <div class="card">
+    <div class="label">GDP</div>
+    <div class="value" id="gdp">-</div>
+  </div>
+
+  <div class="card">
+    <div class="label">Inflation</div>
+    <div class="value" id="inflation">-</div>
+  </div>
+
+  <div class="card">
+    <div class="label">Interest</div>
+    <div class="value" id="interest">-</div>
+  </div>
+
+  <div class="card">
+    <div class="label">GDP Trend</div>
+    <div id="gdpChart"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>

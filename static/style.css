@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b1220;
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin: 10px;
+}
+
+#layout {
+  display: flex;
+  height: 90vh;
+}
+
+#map {
+  flex: 2;
+}
+
+#panel {
+  flex: 1;
+  padding: 20px;
+  background: #111827;
+}
+
+#stats p {
+  font-size: 18px;
+  margin: 10px 0;
+}
